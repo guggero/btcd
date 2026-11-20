@@ -2138,6 +2138,8 @@ func chainErrToGBTErrString(err error) string {
 		return "bad-prevblk"
 	case blockchain.ErrPrevBlockNotBest:
 		return "inconclusive-not-best-prvblk"
+	case blockchain.ErrTimewarpAttack:
+		return "time-timewarp-attack"
 	}
 
 	return "rejected: " + err.Error()
