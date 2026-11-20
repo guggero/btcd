@@ -2149,6 +2149,8 @@ func chainErrToGBTErrString(err error) string {
 		return "bad-cb-locktime"
 	case blockchain.ErrBadCoinbaseSequence:
 		return "bad-cb-sequence"
+	case blockchain.ErrInvalidTxSize:
+		return "bad-txns-size"
 	}
 
 	return "rejected: " + err.Error()
