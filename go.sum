@@ -8,8 +8,6 @@ github.com/btcsuite/btcd/chainhash/v2 v2.0.0 h1:PMLlSloHJuEeB80XG9EjpXWNEKAZAMLl
 github.com/btcsuite/btcd/chainhash/v2 v2.0.0/go.mod h1:mKxcZ7oGTXE7IRV+sS9hP4EVBwc/SzfNR+52IsOP9j8=
 github.com/btcsuite/btcd/v2transport v1.1.0 h1:njd4LQFXdq592zuRECMz5/X/4WWwa6mRPejc9UjL1M0=
 github.com/btcsuite/btcd/v2transport v1.1.0/go.mod h1:DGKT6nNiAbZPT3ihU99GUUxsSiTbipHHyLIlaNJsZR0=
-github.com/btcsuite/btcd/wire/v2 v2.0.2 h1:cvBEg/e6rqRTLGTw+BRajdjOKypoa0+ZLxgzfJ7rnnY=
-github.com/btcsuite/btcd/wire/v2 v2.0.2/go.mod h1:7lmdLFQyLs/KjR/lxj3TDUcb5/BBUMvPRHDmZW2YYms=
 github.com/btcsuite/btclog v1.0.0 h1:sEkpKJMmfGiyZjADwEIgB1NSwMyfdD1FB8v6+w1T0Ns=
 github.com/btcsuite/btclog v1.0.0/go.mod h1:w7xnGOhwT3lmrS4H3b/D1XAXxvh+tbhUm8xeHN2y3TQ=
 github.com/chzyer/logex v1.1.10/go.mod h1:+Ywpsq7O8HXn0nuIou7OrIPyXbp3wmkHB+jjWRnGsAI=

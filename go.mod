@@ -77,3 +77,9 @@ replace github.com/btcsuite/btcd/btcec/v2 => ./btcec
 replace github.com/btcsuite/btcd/txscript/v2 => ./txscript
 
 replace github.com/btcsuite/btcd/chaincfg/v2 => ./chaincfg
+
+// The changes for BIP 54 and BIP 95 (testnet5) span the wire and chaincfg
+// modules as well as the code in this module that makes use of them.
+//
+// TODO: Remove the replace directives once both modules are tagged.
+replace github.com/btcsuite/btcd/wire/v2 => ./wire
