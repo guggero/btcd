@@ -1291,6 +1291,9 @@ func handleGetBlockChainInfo(s *rpcServer, cmd interface{}, closeChan <-chan str
 		case chaincfg.DeploymentTaproot:
 			forkName = "taproot"
 
+		case chaincfg.DeploymentConsensusCleanup:
+			forkName = "consensuscleanup"
+
 		case chaincfg.DeploymentTemplateHash:
 			forkName = "templatehash"
 
