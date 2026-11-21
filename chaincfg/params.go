@@ -1217,7 +1217,7 @@ var TestNet5Params = Params{
 			// TestNet5: The consensus cleanup (BIP0054) is active
 			// from the first block, as required by BIP0095. This
 			// is the only network on which it is active.
-			BitNumber: 3,
+			BitNumber: 6,
 			DeploymentStarter: NewMedianTimeDeploymentStarter(
 				time.Time{}, // Always available for vote
 			),
@@ -1225,6 +1225,45 @@ var TestNet5Params = Params{
 				time.Time{}, // Never expires
 			),
 			AlwaysActiveHeight: 1,
+		},
+		DeploymentTemplateHash: {
+			// The activation parameters of BIP 446 are yet to be
+			// determined. Until then the voting period lies in the
+			// past, so the deployment can't activate and is
+			// reported as failed.
+			BitNumber: 3,
+			DeploymentStarter: NewMedianTimeDeploymentStarter(
+				time.Unix(1199145601, 0), // January 1, 2008 UTC
+			),
+			DeploymentEnder: NewMedianTimeDeploymentEnder(
+				time.Unix(1230767999, 0), // December 31, 2008 UTC
+			),
+		},
+		DeploymentCheckSigFromStack: {
+			// The activation parameters of BIP 348 are yet to be
+			// determined. Until then the voting period lies in the
+			// past, so the deployment can't activate and is
+			// reported as failed.
+			BitNumber: 4,
+			DeploymentStarter: NewMedianTimeDeploymentStarter(
+				time.Unix(1199145601, 0), // January 1, 2008 UTC
+			),
+			DeploymentEnder: NewMedianTimeDeploymentEnder(
+				time.Unix(1230767999, 0), // December 31, 2008 UTC
+			),
+		},
+		DeploymentInternalKey: {
+			// The activation parameters of BIP 349 are yet to be
+			// determined. Until then the voting period lies in the
+			// past, so the deployment can't activate and is
+			// reported as failed.
+			BitNumber: 5,
+			DeploymentStarter: NewMedianTimeDeploymentStarter(
+				time.Unix(1199145601, 0), // January 1, 2008 UTC
+			),
+			DeploymentEnder: NewMedianTimeDeploymentEnder(
+				time.Unix(1230767999, 0), // December 31, 2008 UTC
+			),
 		},
 	},
 

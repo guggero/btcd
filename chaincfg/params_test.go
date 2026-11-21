@@ -287,7 +287,7 @@ func TestTestNet5DiffersFromTestNet4(t *testing.T) {
 
 	// The consensus cleanup (BIP54) is active from the first block.
 	want.Deployments[DeploymentConsensusCleanup] = ConsensusDeployment{
-		BitNumber:          3,
+		BitNumber:          6,
 		DeploymentStarter:  NewMedianTimeDeploymentStarter(time.Time{}),
 		DeploymentEnder:    NewMedianTimeDeploymentEnder(time.Time{}),
 		AlwaysActiveHeight: 1,
