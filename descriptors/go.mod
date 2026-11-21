@@ -7,6 +7,10 @@ replace github.com/btcsuite/btcd/btcutil/v2 => ../btcutil
 
 replace github.com/btcsuite/btcd/chaincfg/v2 => ../chaincfg
 
+// The in-tree chaincfg module needs the testnet5 network magic of the in-tree
+// wire module. Temporary until the wire module is tagged.
+replace github.com/btcsuite/btcd/wire/v2 => ../wire
+
 require (
 	github.com/btcsuite/btcd/address/v2 v2.0.0
 	github.com/btcsuite/btcd/btcec/v2 v2.5.0
