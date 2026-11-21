@@ -186,7 +186,7 @@ func TestConsensusCleanupNeverActive(t *testing.T) {
 		deployment := params.Deployments[DeploymentConsensusCleanup]
 
 		// The deployment uses the same version bit as Bitcoin Core.
-		require.EqualValues(t, 3, deployment.BitNumber, params.Name)
+		require.EqualValues(t, 6, deployment.BitNumber, params.Name)
 
 		// The deployment must not be forced to be active and must not
 		// use any of the speedy trial parameters, as those would defer

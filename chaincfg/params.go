@@ -471,7 +471,7 @@ var MainNetParams = Params{
 			// BIP 54 has no activation parameters on this
 			// network yet. A time frame that lies entirely in
 			// the past makes sure it can never activate.
-			BitNumber: 3,
+			BitNumber: 6,
 			DeploymentStarter: NewMedianTimeDeploymentStarter(
 				time.Unix(1199145601, 0), // January 1, 2008 UTC
 			),
@@ -646,7 +646,7 @@ var RegressionNetParams = Params{
 			// BIP 54 has no activation parameters on this
 			// network yet. A time frame that lies entirely in
 			// the past makes sure it can never activate.
-			BitNumber: 3,
+			BitNumber: 6,
 			DeploymentStarter: NewMedianTimeDeploymentStarter(
 				time.Unix(1199145601, 0), // January 1, 2008 UTC
 			),
@@ -833,7 +833,7 @@ var TestNet3Params = Params{
 			// BIP 54 has no activation parameters on this
 			// network yet. A time frame that lies entirely in
 			// the past makes sure it can never activate.
-			BitNumber: 3,
+			BitNumber: 6,
 			DeploymentStarter: NewMedianTimeDeploymentStarter(
 				time.Unix(1199145601, 0), // January 1, 2008 UTC
 			),
@@ -1009,7 +1009,7 @@ var TestNet4Params = Params{
 			// BIP 54 has no activation parameters on this
 			// network yet. A time frame that lies entirely in
 			// the past makes sure it can never activate.
-			BitNumber: 3,
+			BitNumber: 6,
 			DeploymentStarter: NewMedianTimeDeploymentStarter(
 				time.Unix(1199145601, 0), // January 1, 2008 UTC
 			),
@@ -1343,7 +1343,7 @@ var SimNetParams = Params{
 			// BIP 54 has no activation parameters on this
 			// network yet. A time frame that lies entirely in
 			// the past makes sure it can never activate.
-			BitNumber: 3,
+			BitNumber: 6,
 			DeploymentStarter: NewMedianTimeDeploymentStarter(
 				time.Unix(1199145601, 0), // January 1, 2008 UTC
 			),
@@ -1532,7 +1532,7 @@ func CustomSignetParams(challenge []byte, dnsSeeds []DNSSeed) Params {
 				// BIP 54 has no activation parameters on this
 				// network yet. A time frame that lies entirely in
 				// the past makes sure it can never activate.
-				BitNumber: 3,
+				BitNumber: 6,
 				DeploymentStarter: NewMedianTimeDeploymentStarter(
 					time.Unix(1199145601, 0), // January 1, 2008 UTC
 				),
